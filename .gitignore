@@ -1,0 +1,21 @@
+# Entorno virtual
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Configuración personal de VS Code
+.vscode/
+
+# Archivos temporales
+*.log
+.DS_Store
+
+# Datos sensibles y bases de datos originales
+datos/originales/*
+!datos/originales/.gitkeep

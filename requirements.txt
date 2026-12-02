@@ -1,0 +1,12 @@
+numpy
+pandas
+scipy
+statsmodels
+pingouin
+scikit-posthocs
+lifelines
+matplotlib
+seaborn
+jupyter
+ipykernel
+openpyxl
