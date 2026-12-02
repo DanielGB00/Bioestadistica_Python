@@ -19,3 +19,6 @@ __pycache__/
 # Datos sensibles y bases de datos originales
 datos/originales/*
 !datos/originales/.gitkeep
+
+datos/procesados/*
+!datos/procesados/.gitkeep
