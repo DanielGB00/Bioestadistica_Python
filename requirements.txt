@@ -1,3 +1,8 @@
+
+# ==========================================
+# BIOESTADÍSTICA Y ANÁLISIS DE DATOS
+# ==========================================
+
 numpy
 pandas
 scipy
@@ -5,9 +10,37 @@ statsmodels
 pingouin
 scikit-posthocs
 lifelines
+
+# ==========================================
+# VISUALIZACIÓN
+# ==========================================
+
 matplotlib
 seaborn
+
+# ==========================================
+# JUPYTER Y NOTEBOOKS
+# ==========================================
+
 jupyter
 ipykernel
-openpyxl
 nbstripout
+
+# ==========================================
+# ARCHIVOS EXCEL
+# ==========================================
+
+openpyxl
+
+# ==========================================
+# BASES DE DATOS - POSTGRESQL
+# ==========================================
+
+sqlalchemy
+psycopg[binary]
+
+# ==========================================
+# CONFIGURACIÓN Y VARIABLES DE ENTORNO
+# ==========================================
+
+python-dotenv
