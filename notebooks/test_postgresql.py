@@ -27,3 +27,35 @@ print("Usuario:", os.getenv("DB_USER"))
 
 print("Contraseña configurada:",
       bool(os.getenv("DB_PASSWORD")))
+
+# =====================================================
+# CONFIGURAR RUTA RAÍZ DEL PROYECTO
+# =====================================================
+
+from pathlib import Path
+import sys
+
+RAIZ_PROYECTO = Path(__file__).resolve().parent.parent
+
+if str(RAIZ_PROYECTO) not in sys.path:
+    sys.path.insert(0, str(RAIZ_PROYECTO))
+
+# =====================================================
+# IMPORTAR MÓDULOS DEL PROYECTO
+# =====================================================
+
+from src.conexion.postgresql import engine
+
+import pandas as pd
+
+# Prueba
+from IPython.display import display
+from src.conexion.postgresql import engine
+import pandas as pd
+
+df = pd.read_sql(
+    'SELECT * FROM public."individual_SQL"',
+    engine
+)
+
+display(df.head())
