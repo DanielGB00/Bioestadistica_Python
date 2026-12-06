@@ -1,4 +1,3 @@
-
 # ==========================================
 # BIOESTADÍSTICA Y ANÁLISIS DE DATOS
 # ==========================================
@@ -18,6 +17,8 @@ lifelines
 matplotlib
 seaborn
 plotly
+geopandas 
+pyogrio
 
 # ==========================================
 # JUPYTER Y NOTEBOOKS
