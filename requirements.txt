@@ -17,6 +17,7 @@ lifelines
 
 matplotlib
 seaborn
+plotly
 
 # ==========================================
 # JUPYTER Y NOTEBOOKS
@@ -44,3 +45,5 @@ psycopg[binary]
 # ==========================================
 
 python-dotenv
+
+# PARA INSTALAR RECUERDA: pip install -r requirements.txt
