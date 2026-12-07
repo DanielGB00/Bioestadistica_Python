@@ -19,6 +19,7 @@ seaborn
 plotly
 geopandas 
 pyogrio
+folium
 
 # ==========================================
 # JUPYTER Y NOTEBOOKS
