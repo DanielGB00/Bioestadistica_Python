@@ -24,6 +24,8 @@ __pycache__/
 # Datos sensibles y bases de datos originales
 notebooks/privados/*
 
+resultados/privados/*
+
 datos/originales/*
 !datos/originales/.gitkeep
 
