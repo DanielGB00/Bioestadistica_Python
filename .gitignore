@@ -22,12 +22,12 @@ __pycache__/
 .DS_Store
 
 # Datos sensibles y bases de datos originales
-notebooks/privados/*
-
-resultados/privados/*
-
 datos/originales/*
 !datos/originales/.gitkeep
 
 datos/procesados/*
 !datos/procesados/.gitkeep
+
+notebooks/privados/*
+
+resultados/privados/*
