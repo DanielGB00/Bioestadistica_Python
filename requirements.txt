@@ -9,6 +9,7 @@ statsmodels
 pingouin
 scikit-posthocs
 lifelines
+ipywidgets
 
 # ==========================================
 # VISUALIZACIÓN
@@ -20,6 +21,7 @@ plotly
 geopandas 
 pyogrio
 folium
+contextily
 
 # ==========================================
 # JUPYTER Y NOTEBOOKS
